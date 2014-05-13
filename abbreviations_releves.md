@@ -1,1 +1,3 @@
-http://lite4.framapad.org/p/o5ved3qoTX
+Voir le tableau suivant
+
+http://framacalc.org/bejvzvonef
